@@ -1,4 +1,3 @@
-# Queue
 ## Overview
 Outsourcer has built-in job queueing and dynamic job throttling.  By default, there are four concurrent jobs that can be executed at once.  Jobs are left in a “queued” state until an available slot in the queue is available.
 

@@ -1,4 +1,3 @@
-# FAQ
 **Question**: I’m unable to login with Outsourcer and I get this error message, “Failed to login. Must use a valid Greenplum database account that is a SuperUser.”
 
 **Answer**: Outsourcer uses the database, not the operating system, to authenticate users. The default installation of HAWQ and Greenplum doesn’t allow external connections so you will need to edit your pg_hba.conf file on the MASTER server to allow for external connections. It also doesn’t have the database password set so you’ll also need to set that.

@@ -1,1 +1,3 @@
-Welcome to the outsourcer wiki!
+Outsourcer is an open source Java program that automates all of the tasks needed to load data into Pivotal Greenplum and Pivotal HDB from SQL Server and Oracle by leveraging Java and External Tables. It automates everything for you. You simply define the source to target mapping in a "Job", and then submit the Job into a "Queue" to be processed. It can be done completely from a web browser so no coding is needed.
+
+More details are provided in the documentation link.

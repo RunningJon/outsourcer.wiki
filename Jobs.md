@@ -1,4 +1,3 @@
-# Jobs
 ## Refresh
 Overview
 Refreshing data in Greenplum is very simple with Outsourcer.

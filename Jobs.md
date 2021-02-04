@@ -34,3 +34,8 @@ Overview
 Do you need to convert the Oracle and/or SQL Server DDL to Greenplum syntax and then use gpfdist instead of Outsourcer to load the data? Outsourcer has the solution to just create the tables for you.
 
 Outsourcer sources the DDL from the source database, converts it to Greenplum syntax, and then creates the target schema and table for you.  That is it and it is fast!
+
+## Scheduling
+Scheduling is including starting with Outsourcer 4.0!
+
+Just define the schedule when to execute and let Outsourcer keep your data up to date in Greenplum.
